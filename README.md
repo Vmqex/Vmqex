@@ -1,16 +1,25 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Vmqex/Vmqex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Vmqex
 
-Here are some ideas to get you started:
+**Build. Learn. Improve.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Explore my repositories](https://github.com/Vmqex?tab=repositories)
+
+</div>
+
+---
+
+## About
+
+Welcome to my GitHub. This is where I share projects, experiments, and what I learn along the way.
+
+## Focus
+
+- Building practical projects and solving problems.
+- Writing clear, maintainable code.
+- Learning by doing and documenting the process.
+
+## Projects
+
+This portfolio will grow as I publish new work. Follow my [repositories](https://github.com/Vmqex?tab=repositories) for updates.
